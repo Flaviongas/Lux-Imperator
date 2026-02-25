@@ -16,6 +16,7 @@ import net.minecraft.util.Identifier;
                 FabricItemGroup.builder().displayName(Text.translatable("Flavio's Blocks"))
                         .icon(() -> new ItemStack(ModBlocks.RED_LIGHT)).entries((displayContext, entries) -> {
                             entries.add(ModBlocks.RED_LIGHT);
+                            entries.add(ModBlocks.YELLOW_LIGHT);
 
 
                         }).build());

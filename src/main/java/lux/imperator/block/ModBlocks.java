@@ -17,6 +17,12 @@ import net.minecraft.util.Identifier;
                         .nonOpaque()
                         .noCollision()
                         .strength(-1.0F, 3600000.0F)));
+        public static final Block YELLOW_LIGHT = registerBlock("yellow_light",
+                new Block(FabricBlockSettings.create()
+                        .luminance(state -> 15)
+                        .nonOpaque()
+                        .noCollision()
+                        .strength(-1.0F, 3600000.0F)));
 
         private static Block registerBlock(String name, Block block) {
             registerBlockItem(name, block);
