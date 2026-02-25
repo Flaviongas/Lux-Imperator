@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "lux-imperator",
+	"version": "${version}",
+	"name": "Lux Imperator",
+	"description": "Agrega un nuevo bloque de luz",
+	"authors": [
+"Flaviongas"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/lux-imperator/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lux.imperator.LuxImperator"
+		],
+		"client": [
+			"lux.imperator.LuxImperatorClient"
+		]
+	},
+	"mixins": [
+		"lux-imperator.mixins.json",
+		{
+			"config": "lux-imperator.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
