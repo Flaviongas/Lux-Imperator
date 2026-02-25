@@ -4,18 +4,19 @@ import lux.imperator.LuxImperator;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.object.builder.v1.block.FabricBlockSettings;
 import net.minecraft.block.Block;
-import net.minecraft.block.Blocks;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
-import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 
     public class ModBlocks {
-        public static final Block RED_GLOWSTONE = registerBlock("red_glowstone",
-                new Block(FabricBlockSettings.copyOf(Blocks.GLOWSTONE).sounds(BlockSoundGroup.AMETHYST_BLOCK)));
-
+        public static final Block RED_LIGHT = registerBlock("red_light",
+                new Block(FabricBlockSettings.create()
+                        .luminance(state -> 15)
+                        .nonOpaque()
+                        .noCollision()
+                        .strength(-1.0F, 3600000.0F)));
 
         private static Block registerBlock(String name, Block block) {
             registerBlockItem(name, block);

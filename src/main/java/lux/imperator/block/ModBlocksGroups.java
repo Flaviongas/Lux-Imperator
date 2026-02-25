@@ -14,8 +14,8 @@ import net.minecraft.util.Identifier;
         public static final ItemGroup GLOWSTONE_GROUP = Registry.register(Registries.ITEM_GROUP,
                 new Identifier(LuxImperator.MOD_ID, "lux"),
                 FabricItemGroup.builder().displayName(Text.translatable("Flavio's Blocks"))
-                        .icon(() -> new ItemStack(ModBlocks.RED_GLOWSTONE)).entries((displayContext, entries) -> {
-                            entries.add(ModBlocks.RED_GLOWSTONE);
+                        .icon(() -> new ItemStack(ModBlocks.RED_LIGHT)).entries((displayContext, entries) -> {
+                            entries.add(ModBlocks.RED_LIGHT);
 
 
                         }).build());

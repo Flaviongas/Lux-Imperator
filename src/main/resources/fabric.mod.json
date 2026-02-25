@@ -3,7 +3,7 @@
 	"id": "lux-imperator",
 	"version": "${version}",
 	"name": "Lux Imperator",
-	"description": "Agrega un nuevo bloque de luz",
+	"description": "Agrega nuevos bloques de luz",
 	"authors": [
 "Flaviongas"
 	],
