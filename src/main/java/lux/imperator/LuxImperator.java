@@ -1,7 +1,7 @@
 package lux.imperator;
 
 import lux.imperator.block.ModBlocks;
-import lux.imperator.item.ModItems;
+import lux.imperator.block.ModBlocksGroups;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -21,6 +21,7 @@ public class LuxImperator implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 		ModBlocks.registerModBlocks();
+		ModBlocksGroups.registerBlockGroups();
 		LOGGER.info("Hello Fabric world!");
 	}
 }
